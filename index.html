@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e17">
+<meta name="description" content="AEGIS — Personnel & Administration Portal.">
+<title>AEGIS — Personnel & Administration</title>
+<style>
+:root{color-scheme:dark;--bg:#080e17;--bg2:#0b1420;--panel:#101c2a;--panel2:#0c1724;--line:#26384b;--line2:#344b62;--text:#edf2f7;--muted:#94a5b7;--muted2:#6f8296;--silver:#cbd5df;--gold:#c7aa72;--gold2:#e0c99c;--blue:#80a9d3;--green:#8bc5a2;--red:#df9292;--shadow:0 24px 70px #0007}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg);scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 12%,#17283a 0,transparent 34%),radial-gradient(ellipse at 88% 82%,#111f2d 0,transparent 32%),var(--bg);color:var(--text);font:14px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline-offset:3px}a{color:var(--blue);text-decoration:none}.hidden{display:none!important}.muted{color:var(--muted)}.tiny{font-size:10px;letter-spacing:.14em}.shell{max-width:1440px;margin:auto;padding:24px 34px 34px}.topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14;padding-bottom:17px}.brand{display:flex;align-items:center;gap:12px;color:var(--text);font-weight:800;letter-spacing:.22em}.brand-mark{width:36px;height:42px;display:grid;place-items:center;border:1px solid #9bafc2;color:var(--silver);clip-path:polygon(50% 0,100% 18%,91% 72%,50% 100%,9% 72%,0 18%);font:22px Georgia,serif}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.2em;font-weight:600}.top-actions{display:flex;align-items:center;gap:12px}.online{font-size:10px;letter-spacing:.14em;color:#a9b7c5}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px #8bc5a255;margin-right:8px}.outline-btn,.icon-btn{border:1px solid var(--line);border-radius:8px;background:#0c1724;color:var(--silver);padding:9px 12px}.outline-btn:hover,.icon-btn:hover{border-color:#607b96;background:#132235}.hero{min-height:calc(100vh - 140px);display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,7vw,100px);align-items:center;padding:55px 2vw 40px}.eyebrow,.kicker{font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:750}.eyebrow:before{content:"";display:inline-block;width:25px;height:1px;background:var(--gold);vertical-align:middle;margin:0 10px 3px 0}h1{font-size:clamp(54px,7.4vw,100px);line-height:.94;letter-spacing:-.07em;margin:20px 0 20px;font-weight:650}h1 em{font-family:Georgia,serif;font-weight:400;color:var(--silver)}.lead{max-width:520px;color:#aab8c6;font-size:15px}.seal-area{display:flex;align-items:center;flex-direction:column;margin-top:32px;max-width:350px}.seal{width:164px;filter:drop-shadow(0 14px 32px #0009)}.seal-caption{margin-top:8px;font-size:9px;letter-spacing:.22em;color:#899bad}.login-card,.panel,.tile,.nav-panel{background:linear-gradient(145deg,#142131ed,#0d1723f7);border:1px solid #9aafc522;border-radius:15px;box-shadow:var(--shadow)}.login-card{padding:clamp(22px,3vw,34px);backdrop-filter:blur(10px)}.card-head{display:flex;justify-content:space-between;align-items:start;gap:14px}.card-head h2{font-size:23px;margin:5px 0 0;letter-spacing:-.03em}.lock{width:40px;height:40px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--silver);font-size:19px}.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:23px 0}.field{margin:16px 0}.field label{display:block;color:#b4c1ce;font-size:10px;letter-spacing:.14em;font-weight:750;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;background:#080f19;border:1px solid #304459;border-radius:8px;color:var(--text);outline:none}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#8aa9c9;box-shadow:0 0 0 3px #80a9d31a}.passrow{display:flex}.passrow input{border-radius:8px 0 0 8px}.passrow button{border:1px solid #304459;border-left:0;background:#101d2b;color:var(--silver);padding:0 12px;border-radius:0 8px 8px 0}.primary{border:1px solid #d4c096;background:linear-gradient(100deg,#b89b64,#dfcda7);color:#111923;border-radius:8px;padding:12px 17px;font-weight:850;letter-spacing:.09em}.primary:hover{filter:brightness(1.07)}.primary:disabled{opacity:.55;cursor:wait}.full{width:100%;margin-top:8px}.message{min-height:22px;margin-top:10px;color:var(--gold);font-size:12px}.message.error{color:var(--red)}.message.success{color:var(--green)}.notice{border:1px solid #34485d;background:#0a131e;border-radius:9px;padding:12px;color:#aab8c6;font-size:11px;margin-top:16px}.fine{font-size:10px;color:#7d8fa1;margin:14px 0 0}.footer{border-top:1px solid #ffffff13;margin-top:24px;padding-top:16px;display:flex;justify-content:space-between;gap:14px;color:#718398;font-size:9px;letter-spacing:.12em}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;padding-top:28px;min-height:calc(100vh - 112px)}.sidebar{background:#0b1521d9;border:1px solid #ffffff12;border-radius:14px;padding:18px;height:max-content;position:sticky;top:18px}.side-brand{display:flex;align-items:center;gap:10px;padding:4px 4px 18px;border-bottom:1px solid #ffffff12}.side-brand .brand-mark{width:31px;height:36px;font-size:18px}.side-brand strong{letter-spacing:.2em}.side-brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:.16em}.nav-label{color:#718398;font-size:9px;letter-spacing:.18em;font-weight:800;margin:20px 8px 8px}.nav{display:grid;gap:5px}.nav button{width:100%;text-align:left;border:1px solid transparent;border-radius:8px;background:transparent;color:#aab8c6;padding:10px 11px;font-size:12px}.nav button:hover{background:#ffffff08;color:white}.nav button.active{background:#1a2a3d;border-color:#344b62;color:#f2f5f8}.nav .nav-icon{display:inline-block;width:23px;color:var(--gold);font-size:13px}.sidebar-bottom{border-top:1px solid #ffffff12;margin-top:20px;padding-top:14px}.user-mini{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#354b61,#172536);display:grid;place-items:center;color:#e2d2ad;font-weight:800}.user-mini strong{display:block;font-size:11px}.user-mini small{display:block;color:var(--muted);font-size:9px}.main{min-width:0}.page-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:2px 0 22px}.page-head h1{font-size:36px;line-height:1.1;margin:7px 0 3px;letter-spacing:-.05em}.page-head p{margin:0;color:var(--muted);font-size:12px}.head-actions{display:flex;gap:8px;align-items:center}.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tile{padding:17px}.tile-label{font-size:9px;letter-spacing:.13em;color:var(--muted)}.tile-value{font-size:25px;font-weight:650;margin-top:7px;letter-spacing:-.04em}.tile-sub{font-size:10px;color:var(--muted2);margin-top:3px}.content-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:13px;margin-top:14px}.panel{padding:19px;box-shadow:none}.panel h3{font-size:14px;margin:0 0 12px}.panel p{font-size:12px;color:var(--muted);margin:6px 0}.activity{display:grid;gap:12px}.activity-row{display:flex;gap:11px;align-items:flex-start}.activity-mark{width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:6px;flex:none}.activity-row strong{display:block;font-size:11px;font-weight:650}.activity-row small{display:block;color:var(--muted2);font-size:10px}.status-pill{display:inline-flex;align-items:center;border:1px solid #45624f;color:#a6d3b4;border-radius:30px;padding:3px 8px;font-size:9px;letter-spacing:.08em}.status-pill.pending{border-color:#66563b;color:#e0c99c}.status-pill.inactive{border-color:#704848;color:#e4a1a1}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:9px;margin-top:12px}table{width:100%;border-collapse:collapse;min-width:600px;font-size:11px}th,td{text-align:left;padding:12px 11px;border-bottom:1px solid #ffffff10}th{font-size:9px;color:var(--muted);letter-spacing:.12em;font-weight:750;background:#0b1520}td{color:#d4dde6}tr:last-child td{border-bottom:0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 13px}.form-grid .wide{grid-column:1/-1}.section-note{padding:12px 13px;border:1px solid #34485d;background:#0b1520;border-radius:8px;color:#9fb0c0;font-size:11px;margin:12px 0}.empty{padding:26px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:9px;font-size:12px}.profile-card{display:flex;align-items:center;gap:18px;padding:22px}.profile-emblem{width:82px;height:92px;flex:none}.profile-card h2{margin:0;font-size:22px}.profile-meta{color:var(--muted);font-size:11px}.denied{padding:36px;text-align:center}.denied strong{display:block;font-size:20px;margin:8px}.denied .symbol{font-size:32px;color:var(--gold)}.toast{position:fixed;right:22px;bottom:22px;max-width:360px;background:#142437;border:1px solid #526b83;color:#e5edf5;border-radius:10px;padding:13px 16px;box-shadow:var(--shadow);z-index:20;font-size:12px}
+@media(max-width:1000px){.app{grid-template-columns:210px minmax(0,1fr);gap:14px}.tiles{grid-template-columns:repeat(2,1fr)}.content-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.shell{padding:17px 16px 25px}.hero{grid-template-columns:1fr;gap:25px;padding:42px 0 20px}.hero-copy h1{font-size:61px}.seal-area{margin:22px auto 0}.seal{width:125px}.app{grid-template-columns:1fr;padding-top:18px}.sidebar{position:static;padding:12px}.side-brand{padding-bottom:10px}.nav-label{margin-top:12px}.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar-bottom{display:none}.page-head{align-items:flex-start;flex-direction:column}.page-head h1{font-size:31px}.head-actions{width:100%}.head-actions button{flex:1}.footer{flex-direction:column}}
+@media(max-width:450px){.online{display:none}.tiles{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:13px}.tile-value{font-size:21px}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}.login-card{padding:21px}.hero-copy h1{font-size:54px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">A</span><span>AEGIS<small>PERSONNEL & ADMINISTRATION</small></span></div>
+  <div class="top-actions"><span class="online"><i class="dot"></i><span data-i="online">PORTAL ONLINE</span></span><button class="outline-btn" id="languageBtn" type="button">TR / EN</button></div>
+</header>
+
+<main id="loginView" class="hero">
+  <section class="hero-copy">
+    <div class="eyebrow" data-i="eyebrow">AEGIS PERSONNEL NETWORK</div>
+    <h1 data-html="headline">Access is<br><em>earned.</em></h1>
+    <p class="lead" data-i="intro">Personel, erişim ve operasyon süreçlerinin tek merkezden yönetildiği çalışma alanı.</p>
+    <div class="seal-area">
+      <svg class="seal" viewBox="0 0 240 270" role="img" aria-label="Original AEGIS shield emblem">
+        <defs><linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0e6c9"/><stop offset=".5" stop-color="#aeb9c6"/><stop offset="1" stop-color="#647487"/></linearGradient><linearGradient id="shield" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1b3046"/><stop offset="1" stop-color="#080f19"/></linearGradient></defs>
+        <path d="M120 8 218 44 207 155Q190 220 120 258 50 220 33 155L22 44Z" fill="none" stroke="url(#metal)" stroke-width="3"/>
+        <path d="M120 20 204 51 194 151Q180 207 120 242 60 207 46 151L36 51Z" fill="url(#shield)" stroke="#71859a" stroke-width="1.5"/>
+        <path d="M120 49 140 95 190 99 152 129 164 177 120 150 76 177 88 129 50 99 100 95Z" fill="none" stroke="url(#metal)" stroke-width="2"/>
+        <path d="M120 79c-17 0-29 13-29 29 0 10 5 18 12 23l-5 26 22-12 22 12-5-26c7-5 12-13 12-23 0-16-12-29-29-29Z" fill="none" stroke="url(#metal)" stroke-width="2"/>
+        <path d="M83 195h74" stroke="#b9c4cf" stroke-width="2"/><text x="120" y="220" text-anchor="middle" fill="#d9e0e7" font-size="14" letter-spacing="4" font-family="Arial">AEGIS</text>
+      </svg>
+      <div class="seal-caption">INTEGRITY · DISCIPLINE · TRUST</div>
+    </div>
+  </section>
+  <section class="login-card">
+    <div class="card-head"><div><div class="kicker" data-i="secure">SECURE PERSONNEL ACCESS</div><h2 data-i="verify">Identity verification</h2></div><div class="lock">⌑</div></div>
+    <div class="rule"></div>
+    <form id="loginForm">
+      <div class="field"><label for="loginIdentity" data-i="email">KULLANICI KİMLİĞİ / E-POSTA</label><input id="loginIdentity" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" value="" placeholder="Kullanıcı kimliğinizi girin" required></div>
+      <div class="field"><label for="password" data-i="password">PASSWORD</label><div class="passrow"><input id="password" type="password" autocomplete="current-password" required placeholder="••••••••••••"><button id="togglePassword" type="button" data-i="show">SHOW</button></div></div>
+      <button class="primary full" id="loginSubmit" type="submit" data-i="enter">ENTER PORTAL</button>
+      <div class="message" id="loginMessage" role="status" aria-live="polite"></div>
+    </form>
+    <div class="notice" data-i="notice">Üyelikler herkese açık değildir. Yeni personel davetleri yalnızca Founder ve Director tarafından oluşturulur.</div>
+  </section>
+</main>
+
+<main id="appView" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><span class="brand-mark">A</span><span><strong>AEGIS</strong><small>COMMAND WORKSPACE</small></span></div>
+    <div class="nav-label" data-i="navigation">NAVIGATION</div>
+    <nav class="nav" id="nav">
+      <button class="active" data-page="overview"><span class="nav-icon">◈</span><span data-i="overview">Overview</span></button>
+      <button data-page="personnel"><span class="nav-icon">▤</span><span data-i="personnel">Personnel</span></button>
+      <button data-page="administration" data-min-role="director"><span class="nav-icon">⌘</span><span data-i="administration">Administration</span></button>
+      <button data-page="archives" data-min-role="general"><span class="nav-icon">▣</span><span data-i="archives">Archives</span></button>
+      <button data-page="activity" data-min-role="officer"><span class="nav-icon">◷</span><span data-i="activity">Activity log</span></button>
+      <button data-page="profile"><span class="nav-icon">◎</span><span data-i="profile">My identity</span></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="user-mini"><div class="avatar" id="avatarInitials">A</div><div><strong id="sideName">AEGIS PERSONNEL</strong><small id="sideRole">VERIFIED ACCOUNT</small></div></div><button class="outline-btn" id="logoutBtn" style="width:100%;margin-top:13px" data-i="signout">SIGN OUT</button></div>
+  </aside>
+  <section class="main">
+    <div class="page-head"><div><div class="eyebrow">AEGIS / <span data-i="workspace">WORKSPACE</span></div><h1 id="pageTitle">Command overview</h1><p id="pageSubtitle">Personnel system status and your assigned access.</p></div><div class="head-actions"><span class="status-pill" id="sessionStatus">● SESSION VERIFIED</span><button class="outline-btn" id="mobileLogout" data-i="signout">SIGN OUT</button></div></div>
+    <div id="pageContent"></div>
+  </section>
+</main>
+<footer class="footer"><span>AEGIS © 2026 · PERSONNEL & ADMINISTRATION</span><span>INTEGRITY / DISCIPLINE / TRUST</span></footer>
+</div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+<!--
+AEGIS FOUNDER IDENTITY — SUPABASE SQL SETUP
+Bu SQL, kullanıcı adıyla girişin çalışması için Supabase SQL Editor'da BİR KEZ çalıştırılmalıdır.
+Tek HTML dosyası tarayıcıdan veritabanı fonksiyonu oluşturamaz; SQL bu dosyanın içinde saklanır.
+
+alter table public.profiles add column if not exists login_name text;
+
+-- Önce Supabase Authentication > Users bölümünde Founder Auth kullanıcısını oluşturun.
+-- Aşağıdaki UUID yerine o kullanıcının gerçek UUID değerini yazın.
+update public.profiles
+set full_name = 'FOUNDER 05',
+    login_name = 'FOUNDER-05',
+    role = 'founder',
+    branch = 'Command',
+    status = 'active'
+where id = 'FOUNDER_AUTH_USER_UUID';
+
+create or replace function public.resolve_login_identity(p_identity text)
+returns text
+language sql
+security definer
+set search_path = ''
+as $$
+  select u.email::text
+  from auth.users as u
+  join public.profiles as p on p.id = u.id
+  where lower(trim(p.login_name)) = lower(trim(p_identity))
+    and p.status = 'active'
+  limit 1;
+$$;
+
+revoke all on function public.resolve_login_identity(text) from public;
+grant execute on function public.resolve_login_identity(text) to anon, authenticated;
+
+create unique index if not exists profiles_login_name_lower_uidx
+on public.profiles (lower(login_name))
+where login_name is not null;
+
+FOUNDER HESABI:
+- Giriş kimliği: FOUNDER-05
+- Profil görünen adı: FOUNDER 05
+- Supabase Auth kullanıcısı ayrıca oluşturulmalıdır; Auth e-postası olarak size ait erişebildiğiniz e-posta adresini kullanın.
+- Şifreyi bu HTML dosyasına yazmayın. İlk kurulumda Supabase Auth kullanıcısını oluştururken belirlediğiniz parolayı girin.
+
+GÜVENLİK NOTU:
+- SUPABASE_URL ve SUPABASE_ANON_KEY alanları doldurulmalıdır.
+- Service role key veya sabit parola HTML içine EKLENMEMELİDİR.
+- Founder hesabı Supabase Authentication içinde önceden oluşturulmalıdır.
+- Bu RPC e-posta adresini kullanıcı adıyla eşleştirir. Üretim ortamında kullanıcı adı
+  keşfini sınırlandırmak için Edge Function/rate limit ve ek güvenlik kontrolleri önerilir.
+-->
+<script type="module">
+/*
+  SETUP:
+  1. Create a Supabase project.
+  2. Add the project URL and anon/publishable key below.
+  3. Create the SQL schema and RLS policies described in the accompanying setup guide.
+  4. Deploy the admin-create-member Edge Function.
+  NEVER place a service_role key, password, or private secret in this public HTML file.
+*/
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+const CREATE_MEMBER_FUNCTION = "admin-create-member";
+const ROLE_RANK = {recruit:1,officer:2,general:3,director:4,founder:5};
+const ROLE_NAME = {recruit:"01 — RECRUIT",officer:"02 — OFFICER",general:"03 — GENERAL",director:"04 — DIRECTOR",founder:"05 — FOUNDER"};
+const I18N = {
+tr:{online:"PORTAL ÇEVRİMİÇİ",eyebrow:"AEGIS PERSONEL AĞI",headline:'Erişim<br><em>hak edilir.</em>',intro:"Personel, erişim ve operasyon süreçlerinin tek merkezden yönetildiği çalışma alanı.",secure:"PERSONNEL ACCESS",verify:"Kimlik doğrulama",email:"KULLANICI KİMLİĞİ",password:"PAROLA",show:"GÖSTER",hide:"GİZLE",enter:"PORTALA GİRİŞ",notice:"Üyelikler herkese açık değildir. Yeni personel davetleri yalnızca Founder ve Director tarafından oluşturulur.",navigation:"MENÜ",overview:"Genel bakış",personnel:"Personel",administration:"Yönetim",archives:"Arşivler",activity:"İşlem kayıtları",profile:"Kimliğim",workspace:"ÇALIŞMA ALANI",signout:"OTURUMU KAPAT",overviewTitle:"Komuta görünümü",overviewSub:"Personel sistemi, hesap durumu ve atanmış erişiminiz.",personnelTitle:"Personel dizini",personnelSub:"Yetkiniz dahilindeki personel kayıtları.",adminTitle:"Personel yönetimi",adminSub:"Yetkili yöneticiler tarafından davet oluşturma.",archivesTitle:"Korumalı arşivler",archivesSub:"Erişim rolünüze göre sunulan kurgusal organizasyon belgeleri.",activityTitle:"İşlem kayıtları",activitySub:"Hesabınızla ilişkili kayıtlar.",profileTitle:"Dijital personel kimliği",profileSub:"AEGIS hesabınızın kimlik ve görev bilgileri.",account:"HESAP DURUMU",role:"ERİŞİM SEVİYESİ",branch:"BİRİM / BRANŞ",memberSince:"KATILIM",welcome:"Hoş geldiniz",quick:"HESAP ÖZETİ",policy:"ERİŞİM POLİTİKASI",policyText:"Her istek sunucu tarafında doğrulanmalıdır. Arayüzde menüyü gizlemek tek başına güvenlik sağlamaz.",recent:"SON HAREKETLER",none:"Henüz gösterilecek kayıt bulunmuyor.",create:"Yeni personel daveti",createHint:"Yeni üyenin kimliği, seviyesi ve çalışacağı branş belirlenir. Davet işlemi güvenli sunucu fonksiyonunda doğrulanır.",fullName:"AD SOYAD",memberEmail:"E-POSTA",level:"ERİŞİM SEVİYESİ",branchLabel:"BRANŞ",sendInvite:"DAVET OLUŞTUR",choose:"Seçiniz",adminOnly:"Bu bölüme erişim yetkiniz bulunmuyor.",loadError:"Profil bilgileri yüklenemedi.",active:"ACTIVE",pending:"PENDING",signing:"Kimlik doğrulanıyor…",signedOut:"Oturum kapatıldı.",inviteSent:"Davet isteği sunucuya iletildi.",inviteError:"Davet oluşturulamadı.",noRows:"Kayıt bulunamadı.",directoryNote:"Personel dizini veritabanındaki yetki politikalarına göre listelenir.",founder:"FOUNDER",division:"BÖLÜM"},
+en:{online:"PORTAL ONLINE",eyebrow:"AEGIS PERSONNEL NETWORK",headline:'Access is<br><em>earned.</em>',intro:"A centralized workspace for personnel, access and operational administration.",secure:"SECURE PERSONNEL ACCESS",verify:"Identity verification",email:"IDENTITY",password:"PASSWORD",show:"SHOW",hide:"HIDE",enter:"ENTER PORTAL",notice:"Membership is not public. New personnel invitations can only be created by Founder and Director roles.",navigation:"NAVIGATION",overview:"Overview",personnel:"Personnel",administration:"Administration",archives:"Archives",activity:"Activity log",profile:"My identity",workspace:"WORKSPACE",signout:"SIGN OUT",overviewTitle:"Command overview",overviewSub:"Personnel system status, account state and assigned access.",personnelTitle:"Personnel directory",personnelSub:"Personnel records available to your role.",adminTitle:"Personnel administration",adminSub:"Create invitations as an authorized administrator.",archivesTitle:"Protected archives",archivesSub:"Fictional organizational documents available to your access role.",activityTitle:"Activity records",activitySub:"Records associated with your account.",profileTitle:"Digital personnel identity",profileSub:"Your AEGIS account and assignment details.",account:"ACCOUNT STATUS",role:"ACCESS LEVEL",branch:"DIVISION / BRANCH",memberSince:"JOINED",welcome:"Welcome",quick:"ACCOUNT SUMMARY",policy:"ACCESS POLICY",policyText:"Every request must be authorized server-side. Hiding a menu in the interface is not security.",recent:"RECENT ACTIVITY",none:"There are no records to display yet.",create:"New personnel invitation",createHint:"Set the new member's identity, access level and division. The secure server function validates the request.",fullName:"FULL NAME",memberEmail:"EMAIL",level:"ACCESS LEVEL",branchLabel:"DIVISION",sendInvite:"CREATE INVITATION",choose:"Select",adminOnly:"You are not authorized to access this section.",loadError:"Could not load profile information.",active:"ACTIVE",pending:"PENDING",signing:"Verifying identity…",signedOut:"You have signed out.",inviteSent:"Invitation request was sent to the server.",inviteError:"Could not create invitation.",noRows:"No records found.",directoryNote:"The personnel directory is filtered by database access policies.",founder:"FOUNDER",division:"DIVISION"}
+};
+let lang="tr",sb=null,sessionUser=null,profile=null,toastTimer=null;
+const $=id=>document.getElementById(id), t=k=>I18N[lang][k]||k;
+function setMsg(id,msg,kind=""){const el=$(id);if(el){el.textContent=msg;el.className="message "+kind;}}
+function notify(msg){const el=$("toast");el.textContent=msg;el.classList.remove("hidden");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.add("hidden"),3500);}
+function translate(){document.documentElement.lang=lang;document.querySelectorAll("[data-i]").forEach(el=>el.textContent=t(el.dataset.i));document.querySelectorAll("[data-html]").forEach(el=>el.innerHTML=t(el.dataset.html));}
+$("languageBtn").addEventListener("click",()=>{lang=lang==="tr"?"en":"tr";translate();if(profile)renderPage(currentPage);});
+$("togglePassword").addEventListener("click",()=>{const p=$("password"),show=p.type==="password";p.type=show?"text":"password";$("togglePassword").textContent=t(show?"hide":"show");});
+function configured(){return !SUPABASE_URL.startsWith("YOUR_")&&!SUPABASE_ANON_KEY.startsWith("YOUR_");}
+async function connect(){if(!configured())throw new Error(lang==="tr"?"Supabase henüz yapılandırılmadı. HTML içindeki proje URL ve anon key alanlarını doldurun.":"Supabase is not configured. Add the project URL and anon key in this HTML file.");const {createClient}=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");sb=createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});return sb;}
+async function getProfile(user){const {data,error}=await sb.from("profiles").select("id,full_name,role,branch,status,created_at").eq("id",user.id).single();if(error)throw error;if(!data||data.status!=="active")throw new Error(lang==="tr"?"Hesap aktif değil veya yönetici onayı bekliyor.":"Account is inactive or awaiting administrator approval.");return data;}
+function canSee(minRole){return !minRole||ROLE_RANK[profile?.role]>=ROLE_RANK[minRole];}
+function showApp(p){profile=p;if(p.role==="founder"){p.full_name="FOUNDER 05";}sessionUser=sb.auth.getSession?sessionUser:null;$("loginView").classList.add("hidden");$("appView").classList.remove("hidden");$("sideName").textContent=p.full_name||"AEGIS PERSONNEL";$("sideRole").textContent=ROLE_NAME[p.role]||"UNASSIGNED";$("avatarInitials").textContent=(p.full_name||"A").split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();document.querySelectorAll("[data-min-role]").forEach(b=>b.classList.toggle("hidden",!canSee(b.dataset.minRole)));go("overview");}
+let currentPage="overview";
+function go(page){currentPage=page;document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===page));renderPage(page);}
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-page]");if(!b)return;go(b.dataset.page);});
+function tile(label,value,sub=""){return `<div class="tile"><div class="tile-label">${label}</div><div class="tile-value">${value}</div><div class="tile-sub">${sub}</div></div>`;}
+function header(title,sub){$("pageTitle").textContent=title;$("pageSubtitle").textContent=sub;}
+function denied(){return `<div class="panel denied"><div class="symbol">⌑</div><strong>${t("adminOnly")}</strong><p>${t("policyText")}</p></div>`;}
+async function renderPage(page){
+  if(!profile)return;
+  const titles={overview:["overviewTitle","overviewSub"],personnel:["personnelTitle","personnelSub"],administration:["adminTitle","adminSub"],archives:["archivesTitle","archivesSub"],activity:["activityTitle","activitySub"],profile:["profileTitle","profileSub"]};
+  header(t(titles[page]?.[0]||"overviewTitle"),t(titles[page]?.[1]||"overviewSub"));
+  const root=$("pageContent");root.innerHTML="";
+  if(page==="overview"){
+    root.innerHTML=`<div class="tiles">${tile(t("account"),profile.status.toUpperCase(),t("active"))}${tile(t("role"),ROLE_NAME[profile.role]||"—","AEGIS PERSONNEL")}${tile(t("branch"),escapeHtml(profile.branch||"—"),t("division"))}${tile(t("memberSince"),profile.created_at?new Date(profile.created_at).toLocaleDateString(lang==="tr"?"tr-TR":"en-US"):"—","AEGIS")}</div>
+    <div class="content-grid"><section class="panel"><h3>${t("welcome")}, ${escapeHtml(profile.full_name||"Personnel")}</h3><p>${t("overviewSub")}</p><div class="section-note">${t("policyText")}</div></section><section class="panel"><h3>${t("policy")}</h3><p>${t("policyText")}</p><span class="status-pill">● ${t("active")}</span></section></div>
+    <section class="panel" style="margin-top:14px"><h3>${t("recent")}</h3><div class="empty">${t("none")}</div></section>`;
+  }else if(page==="personnel"){
+    root.innerHTML=`<section class="panel"><h3>${t("personnelTitle")}</h3><p>${t("directoryNote")}</p><div id="directory" class="empty">${lang==="tr"?"Personel kayıtları yükleniyor…":"Loading personnel records…"}</div></section>`;
+    try{const {data,error}=await sb.from("profiles").select("full_name,role,branch,status").order("full_name").limit(100);if(error)throw error;const el=$("directory");if(!data?.length){el.textContent=t("noRows");return;}el.className="table-wrap";el.innerHTML=`<table><thead><tr><th>${t("fullName")}</th><th>${t("level")}</th><th>${t("branchLabel")}</th><th>${t("account")}</th></tr></thead><tbody>${data.map(x=>`<tr><td>${escapeHtml(x.full_name)}</td><td>${escapeHtml(ROLE_NAME[x.role]||"—")}</td><td>${escapeHtml(x.branch||"—")}</td><td><span class="status-pill ${x.status!=="active"?"pending":""}">${escapeHtml(x.status)}</span></td></tr>`).join("")}</tbody></table>`;}catch(err){$("directory").textContent=err.message;}
+  }else if(page==="administration"){
+    if(!canSee("director")){root.innerHTML=denied();return;}
+    root.innerHTML=`<section class="panel"><div class="kicker">AUTHORIZED ADMINISTRATION</div><h3>${t("create")}</h3><p>${t("createHint")}</p><div class="section-note">${lang==="tr"?"Director, Founder seviyesinde kullanıcı oluşturamaz. Rütbe yükseltme ve Founder ataması ayrı, daha sıkı bir işlem olarak sunucu tarafında korunur.":"Directors cannot create Founder accounts. Role elevation and Founder assignment are separate, more restricted server-side operations."}</div>
+    <form id="inviteForm" class="form-grid">
+      <div class="field"><label for="newName">${t("fullName")}</label><input id="newName" maxlength="90" required autocomplete="name" placeholder="Alex Morgan"></div>
+      <div class="field"><label for="newEmail">${t("memberEmail")}</label><input id="newEmail" type="email" required autocomplete="email" placeholder="person@example.com"></div>
+      <div class="field"><label for="newRole">${t("level")}</label><select id="newRole"><option value="recruit">01 — Recruit</option><option value="officer">02 — Officer</option><option value="general">03 — General</option>${profile.role==="founder"?'<option value="director">04 — Director</option>':""}</select></div>
+      <div class="field"><label for="newBranch">${t("branchLabel")}</label><select id="newBranch"><option>Administration</option><option>Research</option><option>Technology</option><option>Operations</option><option>Public Affairs</option><option>Communications</option></select></div>
+      <div class="wide"><button class="primary" type="submit">${t("sendInvite")}</button><div class="message" id="inviteMessage" role="status"></div></div>
+    </form></section>`;
+    $("inviteForm").addEventListener("submit",createInvite);
+  }else if(page==="archives"){
+    if(!canSee("general")){root.innerHTML=denied();return;}
+    root.innerHTML=`<section class="panel"><h3>${t("archivesTitle")}</h3><p>${t("archivesSub")}</p><div class="empty">${lang==="tr"?"Henüz yayımlanmış arşiv kaydı yok.":"No archive records have been published yet."}</div></section>`;
+  }else if(page==="activity"){
+    if(!canSee("officer")){root.innerHTML=denied();return;}
+    root.innerHTML=`<section class="panel"><h3>${t("activityTitle")}</h3><p>${t("activitySub")}</p><div class="empty">${t("none")}</div></section>`;
+  }else if(page==="profile"){
+    root.innerHTML=`<section class="panel profile-card"><svg class="profile-emblem" viewBox="0 0 100 115" aria-hidden="true"><path d="M50 3 94 20 88 67Q80 95 50 111 20 95 12 67L6 20Z" fill="#13263a" stroke="#c7aa72" stroke-width="2"/><path d="M50 25 61 48 85 50 67 66 72 89 50 76 28 89 33 66 15 50 39 48Z" fill="none" stroke="#cbd5df" stroke-width="2"/></svg><div><div class="kicker">AEGIS PERSONNEL IDENTITY</div><h2>${escapeHtml(profile.full_name||"")}</h2><div class="profile-meta">${ROLE_NAME[profile.role]||"—"} · ${escapeHtml(profile.branch||"Unassigned")}</div><p><span class="status-pill">${escapeHtml(profile.status.toUpperCase())}</span></p><div class="profile-meta">ID: ${escapeHtml(profile.id.slice(0,8).toUpperCase())}</div></div></section>`;
+  }
+}
+function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function createInvite(e){
+  e.preventDefault();const btn=e.submitter;btn.disabled=true;setMsg("inviteMessage",lang==="tr"?"Davet yetkisi doğrulanıyor…":"Verifying invitation permissions…");
+  try{
+    const body={full_name:$("newName").value.trim(),email:$("newEmail").value.trim(),role:$("newRole").value,branch:$("newBranch").value};
+    const {data,error}=await sb.functions.invoke(CREATE_MEMBER_FUNCTION,{body});
+    if(error)throw error;
+    setMsg("inviteMessage",t("inviteSent"),"success");$("inviteForm").reset();notify(t("inviteSent"));
+  }catch(err){setMsg("inviteMessage",err.message||t("inviteError"),"error");}
+  finally{btn.disabled=false;}
+}
+async function logout(){if(sb)await sb.auth.signOut();profile=null;sessionUser=null;$("appView").classList.add("hidden");$("loginView").classList.remove("hidden");$("password").value="";setMsg("loginMessage",t("signedOut"),"success");}
+$("logoutBtn").addEventListener("click",logout);$("mobileLogout").addEventListener("click",logout);
+$("loginForm").addEventListener("submit",async e=>{
+  e.preventDefault();const btn=$("loginSubmit");btn.disabled=true;setMsg("loginMessage",t("signing"));
+  try{
+    await connect();
+    const identifier=$("loginIdentity").value.trim();
+    let loginEmail=identifier;
+    if(!identifier.includes("@")){
+      const {data:resolvedEmail,error:resolveError}=await sb.rpc("resolve_login_identity",{p_identity:identifier});
+      if(resolveError)throw new Error(lang==="tr"?"Kimlik eşleştirmesi yapılamadı. Supabase kimlik giriş fonksiyonunu kontrol edin.":"Identity lookup failed. Check the Supabase identity login function.");
+      if(!resolvedEmail)throw new Error(lang==="tr"?"Bu kimlik bulunamadı.":"Identity not found.");
+      loginEmail=resolvedEmail;
+    }
+    const {data,error}=await sb.auth.signInWithPassword({email:loginEmail,password:$("password").value});
+    if(error)throw error;sessionUser=data.user;const p=await getProfile(data.user);showApp(p);
+  }
+  catch(err){setMsg("loginMessage",err.message||"Authentication failed.","error");}
+  finally{btn.disabled=false;}
+});
+async function boot(){
+  translate();
+  if(!configured())return;
+  try{await connect();const {data}=await sb.auth.getSession();if(data.session){sessionUser=data.session.user;const p=await getProfile(data.session.user);showApp(p);}
+    sb.auth.onAuthStateChange(async(event,s)=>{if(event==="SIGNED_OUT"){profile=null;$("appView").classList.add("hidden");$("loginView").classList.remove("hidden");}else if(event==="SIGNED_IN"&&s?.user&&!profile){try{showApp(await getProfile(s.user));}catch(e){setMsg("loginMessage",e.message,"error");}}});
+  }catch(err){setMsg("loginMessage",err.message,"error");}
+}
+boot();
+</script>
+</body>
+</html>
